@@ -44,9 +44,9 @@ Teams of three build a working Android app against the clock at STI's Tagisan ng
 | | What it does | Status | Live |
 |---|---|---|---|
 | **[Planora](https://github.com/kkyleee23/Planora-Official)** | A free task manager for Android and web with a built-in AI assistant called Nora. Tasks, notes and goals in one place, saved on your own device. No ads, and it works with the network off. | Live | [planora-official.vercel.app](https://planora-official.vercel.app) |
-| **[PrintScr](https://github.com/kkyleee23/PrintScr)** | Upload a PDF, a deck, or a photo of your notes and get back a summary, the key terms, flashcards and a practice quiz, built only from what is in the file. Parsing runs on the server before anything reaches a model. | Shipped, in maintenance | [printscr.vercel.app](https://printscr.vercel.app) |
-| **[Studs](https://github.com/kkyleee23/Studs)** | Student and teacher management that runs outside the LMS a school already has. Attendance, activities and scores in one place, without waiting on IT to provision anything. | Shipped, in maintenance | [studs-web.vercel.app](https://studs-web.vercel.app) |
-| **[Keepsake](https://github.com/kkyleee23/Keepsake)** | Make something for one person to keep. Write a letter, add photos or a small book, seal it in an envelope and send a private link. They open it in the browser, with no account and no app. | In progress | [keepsake-ph.vercel.app](https://keepsake-ph.vercel.app) |
+| **[PrintScr](https://github.com/kkyleee23/PrintScr)** | Upload a PDF, a deck, or a photo of your notes and get back a summary, the key terms, flashcards and a practice quiz, built only from what is in the file. Parsing runs on the server before anything reaches a model. | Live | [printscr.vercel.app](https://printscr.vercel.app) |
+| **[Studs](https://github.com/kkyleee23/Studs)** | Student and teacher management that runs outside the LMS a school already has. Attendance, activities and scores in one place, without waiting on IT to provision anything. | Live | [studs-web.vercel.app](https://studs-web.vercel.app) |
+| **[Keepsake](https://github.com/kkyleee23/Keepsake)** | Make something for one person to keep. Write a letter, add photos or a small book, seal it in an envelope and send a private link. They open it in the browser, with no account and no app. | Live | [keepsake-ph.vercel.app](https://keepsake-ph.vercel.app) |
 
 <br/>
 
@@ -54,7 +54,7 @@ Teams of three build a working Android app against the clock at STI's Tagisan ng
 
 - **An API or a backend.** The data model, the endpoints, auth, and the deployment. You get something your front end can talk to, with the queries in one place rather than scattered through the app.
 - **A website or a mobile app.** A whole product, front to back: the pages, the data behind them, and the deploy. I start in plain HTML, CSS and JavaScript and only pull in a framework where it earns its weight, so it stays fast and cheap to run. Ships to the web or to Android.
-- **A capstone that has to ship.** I have shipped three products end to end this year. I can take the half nobody on the team wants, usually the database and the server, and get it running before the defence.
+- **A capstone that has to ship.** I have shipped four products end to end this year. I can take the half nobody on the team wants, usually the database and the server, and get it running before the defence.
 - **An internal tool.** The small thing a business keeps doing in a spreadsheet. Attendance, records, uploads, a reviewer. Built plain so it stays cheap to host and easy to hand over.
 - **Short clips and AI video.** Long footage cut down to the part worth watching, or a video made from AI-generated shots. I handle the cut, the captions and the timing, and size it for YouTube or TikTok. New, and still building samples.
 
