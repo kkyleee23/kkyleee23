@@ -56,7 +56,7 @@ Teams of three build a working Android app against the clock at STI's Tagisan ng
 - **A website or a mobile app.** A whole product, front to back: the pages, the data behind them, and the deploy. I start in plain HTML, CSS and JavaScript and only pull in a framework where it earns its weight, so it stays fast and cheap to run. Ships to the web or to Android.
 - **A capstone that has to ship.** I have shipped three products end to end this year. I can take the half nobody on the team wants, usually the database and the server, and get it running before the defence.
 - **An internal tool.** The small thing a business keeps doing in a spreadsheet. Attendance, records, uploads, a reviewer. Built plain so it stays cheap to host and easy to hand over.
-- **Short clips and AI video.** Long footage cut down to the part worth watching, or a video made from AI-generated shots. I handle the cut, the captions and the timing, and size it for YouTube or TikTok.
+- **Short clips and AI video.** Long footage cut down to the part worth watching, or a video made from AI-generated shots. I handle the cut, the captions and the timing, and size it for YouTube or TikTok. New, and still building samples.
 
 <br/>
 
@@ -122,13 +122,10 @@ Teams of three build a working Android app against the clock at STI's Tagisan ng
 **Video**
 
 ![CapCut](https://img.shields.io/badge/CapCut-0d1117?style=flat-square)
-![AI video generation](https://img.shields.io/badge/AI_video_generation-0d1117?style=flat-square)
-![YouTube](https://img.shields.io/badge/YouTube-0d1117?style=flat-square&logo=youtube&logoColor=58a6ff)
-![TikTok](https://img.shields.io/badge/TikTok-0d1117?style=flat-square&logo=tiktok&logoColor=58a6ff)
 
 </div>
 
-<sub>All of it used in something I built, some of it in private repos. Also studied: Vue.js · Capacitor · PHP · Laravel · FastAPI · MySQL · MongoDB · Grok · Ollama · GitHub Actions · Postman · Figma · C++.</sub>
+<sub>All of it used in something I built, some of it in private repos. Also studied or learning now: Vue.js · Capacitor · PHP · Laravel · FastAPI · MySQL · MongoDB · Grok · Ollama · GitHub Actions · Postman · Figma · C++ · AI video generation.</sub>
 
 <br/>
 
